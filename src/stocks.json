@@ -53559,7 +53559,8 @@
         "Name": "L3Harris Technologies, Inc.",
         "Security Name": "L3Harris Technologies, Inc. Common Stock",
         "Country": "USA",
-        "Exchange": "NYSE"
+        "Exchange": "NYSE",
+        "ownEtrade": true
     },
     {
         "Symbol": "LI",
@@ -66114,10 +66115,10 @@
         "Name": "Hennessy Capital Investment Corp VII",
         "Country": "USA",
         "Exchange": "NASDAQ",
-        "ownWebull": true,
         "lastWebullTradeDate": "2026-09-24",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 3.27,
+        "Penny": true,
         "hasWebullSell": false
     },
     {
