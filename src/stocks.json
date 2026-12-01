@@ -64783,6 +64783,7 @@
         "Name": "NXP Semiconductors NV",
         "Country": "USA",
         "Exchange": "NASDAQ",
+        "ownWebull": true,
         "dividend": true
     },
     {
@@ -75839,7 +75840,8 @@
         "Name": "Reinsurance Group of America, Incorporated",
         "Security Name": "Reinsurance Group of America, Incorporated Common Stock",
         "Country": "USA",
-        "Exchange": "NYSE"
+        "Exchange": "NYSE",
+        "ownEtrade": true
     },
     {
         "Symbol": "RGC",
