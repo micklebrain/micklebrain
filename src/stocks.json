@@ -52962,7 +52962,8 @@
         "Symbol": "LECO",
         "Name": "LINCOLN ELEC HLDGS INC",
         "Country": "USA",
-        "Exchange": "NASDAQ"
+        "Exchange": "NASDAQ",
+        "ownWebull": true
     },
     {
         "Symbol": "LEDS",
