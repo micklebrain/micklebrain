@@ -6625,7 +6625,8 @@
         "Symbol": "ASND",
         "Name": "ASCENDIS PHARMA A/S",
         "Country": "USA",
-        "Exchange": "NASDAQ"
+        "Exchange": "NASDAQ",
+        "ownWebull": true
     },
     {
         "Symbol": "ASO",
@@ -68502,11 +68503,11 @@
         "Symbol": "PDC",
         "Name": "Perpetuals.com Ltd",
         "Country": "Japan",
-        "Exchange": "NASDAQ",
-        "ownWebull": true,
+        "Exchange": "NASDAQ", 
         "lastWebullTradeDate": "2026-07-09",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 4.7,
+        "Penny": true,
         "hasWebullSell": true
     },
     {
