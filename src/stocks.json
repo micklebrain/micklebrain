@@ -47110,7 +47110,8 @@
         "Name": "IQVIA Holdings, Inc.",
         "Security Name": "IQVIA Holdings, Inc. Common Stock",
         "Country": "USA",
-        "Exchange": "NYSE"
+        "Exchange": "NYSE",
+        "ownEtrade": true
     },
     {
         "Symbol": "IR",
