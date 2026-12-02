@@ -54705,11 +54705,11 @@
         "Symbol": "LRE",
         "Name": "Lead Real Estate Co Ltd",
         "Country": "Japan",
-        "Exchange": "NASDAQ",
-        "ownWebull": true,
+        "Exchange": "NASDAQ",        
         "lastWebullTradeDate": "2026-04-01",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 1.32,
+        "Penny": true,
         "hasWebullSell": true
     },
     {
