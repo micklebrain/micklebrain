@@ -10993,7 +10993,8 @@
         "Symbol": "BIIB",
         "Name": "BIOGEN INC",
         "Country": "USA",
-        "Exchange": "NASDAQ"
+        "Exchange": "NASDAQ",
+        "ownEtrade": true
     },
     {
         "Symbol": "BIII",
