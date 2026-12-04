@@ -41199,10 +41199,11 @@
         "hasWebullSell": false
     },
     {
-        "Symbol": "HEI.A",
+        "Symbol": "HEI-A",
         "Name": "Heico Corporation",
         "Security Name": "Heico Corporation Common Stock",
-        "Country": "USA"
+        "Country": "USA",
+        "ownWebull": true
     },
     {
         "Symbol": "HEIA",
@@ -41825,12 +41826,13 @@
         "Name": "AMTD Digital Inc.",
         "Security Name": "AMTD Digital Inc. American Depositary Shares (every five of which represent two Class A Ordinary Shares)",
         "Country": "France",
-        "Exchange": "NYSE",
-        "ownWebull": true,
+        "Exchange": "NYSE",        
         "lastWebullTradeDate": "2026-04-23",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 1.68,
-        "hasWebullSell": true
+        "ownWebull": true,
+        "hasWebullSell": true,
+        "Penny": true
     },
     {
         "Symbol": "HKHHY",
@@ -99933,13 +99935,13 @@
         "Symbol": "XRX",
         "Name": "Xerox Holdings Corp",
         "Country": "USA",
-        "Exchange": "NASDAQ",
-        "dividend": true,
-        "ownWebull": true,
+        "Exchange": "NASDAQ",        
         "lastWebullTradeDate": "2026-10-29",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 1.77,
-        "hasWebullSell": true
+        "hasWebullSell": true,
+        "dividend": true,
+        "Penny": true
     },
     {
         "Symbol": "XSD",
