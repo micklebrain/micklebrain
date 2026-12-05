@@ -41012,11 +41012,11 @@
         "Name": "HDFC Bank Ltd",
         "Country": "India",
         "Exchange": "NYSE",
-        "dividend": true,
-        "ownWebull": true,
         "lastWebullTradeDate": "2025-09-19",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 35.43,
+        "dividend": true,
+        "ownWebull": true,
         "hasWebullSell": false
     },
     {
@@ -41098,11 +41098,11 @@
         "Name": "Hawaiian Electric Industries, Inc.",
         "Security Name": "Hawaiian Electric Industries, Inc. Common Stock",
         "Country": "USA",
-        "Exchange": "NYSE",
-        "ownWebull": true,
+        "Exchange": "NYSE",        
         "lastWebullTradeDate": "2026-08-24",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 11.45,
+        "ownWebull": true,
         "hasWebullSell": true
     },
     {
@@ -41191,11 +41191,11 @@
         "Name": "Heico Corporation",
         "Security Name": "Heico Corporation Common Stock",
         "Country": "USA",
-        "Exchange": "NYSE",
-        "ownWebull": true,
+        "Exchange": "NYSE",        
         "lastWebullTradeDate": "2026-10-20",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 307.35,
+        "ownWebull": true,
         "hasWebullSell": false
     },
     {
