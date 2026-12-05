@@ -172,7 +172,7 @@ print(f"{len(printedResults)} / {totalNumberStocks} stocks | {percentageComplete
 # upcoming splits -
 # upcoming delisting -
 # upcoming spin offs -
-stocksToAdd = [""]
+stocksToAdd = ["RACV"]
 
 for stock in stocksToAdd:
-    addStock(stock, name="Anthropic")
+    addStock(stock, name="Research Alliance Corporation V")

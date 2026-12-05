@@ -41098,7 +41098,7 @@
         "Name": "Hawaiian Electric Industries, Inc.",
         "Security Name": "Hawaiian Electric Industries, Inc. Common Stock",
         "Country": "USA",
-        "Exchange": "NYSE",        
+        "Exchange": "NYSE",
         "lastWebullTradeDate": "2026-08-24",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 11.45,
@@ -41191,7 +41191,7 @@
         "Name": "Heico Corporation",
         "Security Name": "Heico Corporation Common Stock",
         "Country": "USA",
-        "Exchange": "NYSE",        
+        "Exchange": "NYSE",
         "lastWebullTradeDate": "2026-10-20",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 307.35,
@@ -41826,7 +41826,7 @@
         "Name": "AMTD Digital Inc.",
         "Security Name": "AMTD Digital Inc. American Depositary Shares (every five of which represent two Class A Ordinary Shares)",
         "Country": "France",
-        "Exchange": "NYSE",        
+        "Exchange": "NYSE",
         "lastWebullTradeDate": "2026-04-23",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 1.68,
@@ -42711,10 +42711,10 @@
         "Name": "Husqvarna Ab",
         "Country": "Sweden",
         "Exchange": "OTC Pink",
-        "ownWebull": true,
         "lastWebullTradeDate": "2025-07-03",
         "lastWebullSide": "SELL",
         "lastWebullFillPrice": 10.79,
+        "ownWebull": true,
         "hasWebullSell": true
     },
     {
@@ -42738,11 +42738,11 @@
         "Security Name": "The Hershey Company Common Stock",
         "Country": "USA",
         "Exchange": "NYSE",
-        "dividend": true,
-        "ownWebull": true,
         "lastWebullTradeDate": "2026-09-28",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 165.26,
+        "dividend": true,
+        "ownWebull": true,
         "hasWebullSell": true
     },
     {
@@ -42917,11 +42917,11 @@
         "Security Name": "Hubbell Inc Common Stock",
         "Country": "USA",
         "Exchange": "NYSE",
-        "dividend": true,
-        "ownWebull": true,
         "lastWebullTradeDate": "2026-03-23",
         "lastWebullSide": "SELL",
         "lastWebullFillPrice": 495.02,
+        "dividend": true,
+        "ownWebull": true,
         "hasWebullSell": true
     },
     {
@@ -42941,11 +42941,11 @@
         "Name": "HubSpot, Inc.",
         "Security Name": "HubSpot, Inc. Common Stock",
         "Country": "USA",
-        "Exchange": "NYSE",
-        "ownWebull": true,
+        "Exchange": "NYSE",        
         "lastWebullTradeDate": "2026-08-12",
         "lastWebullSide": "SELL",
         "lastWebullFillPrice": 208.73,
+        "ownWebull": true,
         "hasWebullSell": true
     },
     {
@@ -43051,11 +43051,11 @@
         "Symbol": "HUT",
         "Name": "Hut 8 Mining",
         "Country": "USA",
-        "Exchange": "NASDAQ",
-        "ownWebull": true,
+        "Exchange": "NASDAQ",        
         "lastWebullTradeDate": "2024-10-16",
         "lastWebullSide": "SELL",
         "lastWebullFillPrice": 12.37,
+        "ownWebull": true,
         "hasWebullSell": true
     },
     {
@@ -54710,7 +54710,7 @@
         "Symbol": "LRE",
         "Name": "Lead Real Estate Co Ltd",
         "Country": "Japan",
-        "Exchange": "NASDAQ",        
+        "Exchange": "NASDAQ",
         "lastWebullTradeDate": "2026-04-01",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 1.32,
@@ -68506,7 +68506,7 @@
         "Symbol": "PDC",
         "Name": "Perpetuals.com Ltd",
         "Country": "Japan",
-        "Exchange": "NASDAQ", 
+        "Exchange": "NASDAQ",
         "lastWebullTradeDate": "2026-07-09",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 4.7,
@@ -74593,6 +74593,10 @@
         "Country": "USA",
         "Exchange": "Cboe BZX",
         "Pooled": true
+    },
+    {
+        "Symbol": "RACV",
+        "Name": "Research Alliance Corporation V"
     },
     {
         "Symbol": "RADX",
@@ -84841,7 +84845,7 @@
         "Symbol": "SSM",
         "Name": "Sono Group NV",
         "Country": "Germany",
-        "Exchange": "NASDAQ",        
+        "Exchange": "NASDAQ",
         "lastWebullTradeDate": "2026-05-26",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 3.92,
@@ -98317,6 +98321,10 @@
         "Exchange": "NASDAQ"
     },
     {
+        "Symbol": "WWB",
+        "Name": "Windward Bio AG"
+    },
+    {
         "Symbol": "WWD",
         "Name": "Woodward, Inc.",
         "Country": "USA",
@@ -99935,7 +99943,7 @@
         "Symbol": "XRX",
         "Name": "Xerox Holdings Corp",
         "Country": "USA",
-        "Exchange": "NASDAQ",        
+        "Exchange": "NASDAQ",
         "lastWebullTradeDate": "2026-10-29",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 1.77,
