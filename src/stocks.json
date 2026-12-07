@@ -41829,8 +41829,7 @@
         "Exchange": "NYSE",
         "lastWebullTradeDate": "2026-04-23",
         "lastWebullSide": "BUY",
-        "lastWebullFillPrice": 1.68,
-        "ownWebull": true,
+        "lastWebullFillPrice": 1.68,        
         "hasWebullSell": true,
         "Penny": true
     },
