@@ -63990,7 +63990,8 @@
         "Name": "Nucor Corporation",
         "Security Name": "Nucor Corporation Common Stock",
         "Country": "USA",
-        "Exchange": "NYSE"
+        "Exchange": "NYSE",
+        "ownWebull": true
     },
     {
         "Symbol": "NUEM",
