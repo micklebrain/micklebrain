@@ -52397,11 +52397,11 @@
         "Security Name": "Direxion Daily S&P Biotech Bull 3X Shares",
         "Country": "USA",
         "Exchange": "NYSE Arca",
-        "Pooled": true,
-        "ownWebull": true,
         "lastWebullTradeDate": "2025-09-24",
         "lastWebullSide": "SELL",
         "lastWebullFillPrice": 86.31,
+        "Pooled": true,
+        "ownWebull": true,
         "hasWebullSell": true
     },
     {
@@ -52410,8 +52410,8 @@
         "Security Name": "Tradr 2X Long ALAB Daily ETF",
         "Country": "USA",
         "Exchange": "Cboe BZX",
-        "Pooled": true,
-        "ownEtrade": true
+        "ownEtrade": true,
+        "Pooled": true        
     },
     {
         "Symbol": "LAC",
