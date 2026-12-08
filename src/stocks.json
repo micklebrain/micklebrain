@@ -3886,7 +3886,8 @@
         "Symbol": "ALLO",
         "Name": "ALLOGENE THERAPEUTICS INC",
         "Country": "USA",
-        "Exchange": "NASDAQ"
+        "Exchange": "NASDAQ",
+        "Penny": true
     },
     {
         "Symbol": "ALLR",
