@@ -4968,7 +4968,8 @@
         "Name": "Angel Studios, Inc.",
         "Security Name": "Angel Studios, Inc. Class A Common Stock",
         "Country": "USA",
-        "Exchange": "NYSE"
+        "Exchange": "NYSE",
+        "ownEtrade": true
     },
     {
         "Symbol": "ANIK",
@@ -8813,7 +8814,8 @@
         "Symbol": "BANL",
         "Name": "CBL INTL LTD",
         "Country": "USA",
-        "Exchange": "NASDAQ"
+        "Exchange": "NASDAQ",
+        "ownEtrade": true
     },
     {
         "Symbol": "BANR",
@@ -15210,7 +15212,8 @@
         "Symbol": "CAMP",
         "Name": "CAMP4 THERAPEUTICS CORP",
         "Country": "USA",
-        "Exchange": "NASDAQ"
+        "Exchange": "NASDAQ",
+        "ownEtrade": true
     },
     {
         "Symbol": "CAMT",
@@ -36005,7 +36008,8 @@
         "Symbol": "FXHO",
         "Name": "UTIME LTD",
         "Country": "USA",
-        "Exchange": "NASDAQ"
+        "Exchange": "NASDAQ",
+        "ownEtrade": true
     },
     {
         "Symbol": "FXI",
@@ -38757,7 +38761,8 @@
         "Name": "Genworth Financial Inc",
         "Security Name": "Genworth Financial Inc Common Stock",
         "Country": "USA",
-        "Exchange": "NYSE"
+        "Exchange": "NYSE",
+        "ownEtrade": true
     },
     {
         "Symbol": "GO",
@@ -41830,7 +41835,7 @@
         "Exchange": "NYSE",
         "lastWebullTradeDate": "2026-04-23",
         "lastWebullSide": "BUY",
-        "lastWebullFillPrice": 1.68,        
+        "lastWebullFillPrice": 1.68,
         "hasWebullSell": true,
         "Penny": true
     },
@@ -42941,7 +42946,7 @@
         "Name": "HubSpot, Inc.",
         "Security Name": "HubSpot, Inc. Common Stock",
         "Country": "USA",
-        "Exchange": "NYSE",        
+        "Exchange": "NYSE",
         "lastWebullTradeDate": "2026-08-12",
         "lastWebullSide": "SELL",
         "lastWebullFillPrice": 208.73,
@@ -43051,7 +43056,7 @@
         "Symbol": "HUT",
         "Name": "Hut 8 Mining",
         "Country": "USA",
-        "Exchange": "NASDAQ",        
+        "Exchange": "NASDAQ",
         "lastWebullTradeDate": "2024-10-16",
         "lastWebullSide": "SELL",
         "lastWebullFillPrice": 12.37,
@@ -52411,7 +52416,7 @@
         "Country": "USA",
         "Exchange": "Cboe BZX",
         "ownEtrade": true,
-        "Pooled": true        
+        "Pooled": true
     },
     {
         "Symbol": "LAC",
@@ -74311,6 +74316,11 @@
         "Exchange": "NASDAQ"
     },
     {
+        "Symbol": "QUIT",
+        "Name": "Achieve Life Sciences Inc",
+        "ownEtrade": true
+    },
+    {
         "Symbol": "QUIZ",
         "Name": "Zacks Trust Zacks Quality International ETF",
         "Security Name": "Zacks Trust Zacks Quality International ETF",
@@ -75890,7 +75900,8 @@
         "Name": "Royal Gold Inc",
         "Country": "USA",
         "Exchange": "NASDAQ",
-        "dividend": true
+        "dividend": true,
+        "ownEtrade": true
     },
     {
         "Symbol": "RGLO",
