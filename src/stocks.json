@@ -430,11 +430,11 @@
         "Symbol": "AAL",
         "Name": "American Ailine",
         "Country": "USA",
-        "Exchange": "NASDAQ",
-        "ownWebull": true,
+        "Exchange": "NASDAQ",        
         "lastWebullTradeDate": "2026-10-14",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 12.05,
+        "ownWebull": true,
         "hasWebullSell": true
     },
     {
