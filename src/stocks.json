@@ -37890,7 +37890,8 @@
         "Name": "Glaukos Corporation",
         "Security Name": "Glaukos Corporation Common Stock",
         "Country": "USA",
-        "Exchange": "NYSE"
+        "Exchange": "NYSE",
+        "ownEtrade": true
     },
     {
         "Symbol": "GL",
@@ -39106,7 +39107,8 @@
         "Name": "Group 1 Automotive, Inc.",
         "Security Name": "Group 1 Automotive, Inc. Common Stock",
         "Country": "USA",
-        "Exchange": "NYSE"
+        "Exchange": "NYSE",
+        "ownWebull": true
     },
     {
         "Symbol": "GPIQ",
