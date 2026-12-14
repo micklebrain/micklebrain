@@ -23858,8 +23858,7 @@
         "Symbol": "DGNX",
         "Name": "Diginex Limited",
         "Country": "Hong Kong",
-        "Exchange": "NASDAQ",
-        "ownWebull": true,
+        "Exchange": "NASDAQ",        
         "lastWebullTradeDate": "2026-06-04",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 1.06,
@@ -84965,11 +84964,10 @@
         "Exchange": "NYSE"
     },
     {
-        "Symbol": "SSTI",
+        "Symbol": "SSTICVR11WB",
         "Name": "SoundThinking Inc",
         "Country": "USA",
-        "Exchange": "NASDAQ",
-        "ownWebull": true,
+        "Exchange": "NASDAQ",        
         "lastWebullTradeDate": "2025-07-31",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 11.6,
