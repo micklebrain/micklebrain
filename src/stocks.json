@@ -33753,7 +33753,8 @@
         "Symbol": "FLY",
         "Name": "FIREFLY AEROSPACE INC",
         "Country": "USA",
-        "Exchange": "NASDAQ"
+        "Exchange": "NASDAQ",
+        "ownWebull": true
     },
     {
         "Symbol": "FLYD",
@@ -35682,8 +35683,7 @@
         "Symbol": "FULC",
         "Name": "Fulcrum Therapeutics",
         "Country": "USA",
-        "Exchange": "NASDAQ",
-        "ownWebull": true,
+        "Exchange": "NASDAQ",        
         "lastWebullTradeDate": "2025-04-22",
         "lastWebullSide": "SELL",
         "lastWebullFillPrice": 3.51,
@@ -84973,6 +84973,7 @@
         "lastWebullTradeDate": "2025-07-31",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 11.6,
+        "ownWebull": true,
         "hasWebullSell": true
     },
     {
