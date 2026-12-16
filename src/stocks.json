@@ -12664,12 +12664,6 @@
         "Exchange": "NASDAQ"
     },
     {
-        "Symbol": "BON",
-        "Name": "BON NATURAL LIFE LIMITED",
-        "Country": "USA",
-        "Exchange": "NASDAQ"
-    },
-    {
         "Symbol": "BOND",
         "Name": "PIMCO Active Bond Exchange",
         "Security Name": "PIMCO Active Bond Exchange-Traded Fund Exchange-Traded Fund",
@@ -58672,7 +58666,8 @@
         "Name": "Modine Manufacturing Company",
         "Security Name": "Modine Manufacturing Company Common Stock",
         "Country": "USA",
-        "Exchange": "NYSE"
+        "Exchange": "NYSE",
+        "ownEtrade": true
     },
     {
         "Symbol": "MODD",
@@ -96990,6 +96985,7 @@
         "Security Name": "Welltower Inc. Common Stock",
         "Country": "USA",
         "Exchange": "NYSE",
+        "ownEtrade": true,
         "Pooled": true
     },
     {
