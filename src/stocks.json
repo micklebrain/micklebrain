@@ -16303,7 +16303,6 @@
         "Security Name": "Cadeler A/S American Depositary Share (each representing four (4) Ordinary Shares)",
         "Country": "Denmark",
         "Exchange": "NYSE",
-        "ownWebull": true,
         "lastWebullTradeDate": "2026-10-21",
         "lastWebullSide": "SELL",
         "lastWebullFillPrice": 24.76,
@@ -16514,7 +16513,7 @@
         "Name": "Constellation Energy Corp",
         "Country": "USA",
         "Exchange": "NASDAQ",
-        "ownWebull": true,
+        "ownEtrade": true,
         "dividend": true
     },
     {
@@ -34264,16 +34263,10 @@
     },
     {
         "Symbol": "FNV",
-        "Name": "Franco",
-        "Security Name": "Franco-Nevada Corporation",
-        "Country": "USA",
-        "Exchange": "NYSE"
-    },
-    {
-        "Symbol": "FNV",
         "Name": "Franco-Nevada Corp",
         "Country": "USA",
         "Exchange": "NYSE",
+        "ownWebull": true,
         "dividend": true
     },
     {
@@ -81847,7 +81840,8 @@
         "Symbol": "SLGL",
         "Name": "SOL-GEL TECHNOLOGIES LTD",
         "Country": "USA",
-        "Exchange": "NASDAQ"
+        "Exchange": "NASDAQ",
+        "ownEtrade": true
     },
     {
         "Symbol": "SLGN",
