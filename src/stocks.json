@@ -16514,6 +16514,7 @@
         "Name": "Constellation Energy Corp",
         "Country": "USA",
         "Exchange": "NASDAQ",
+        "ownWebull": true,
         "dividend": true
     },
     {
