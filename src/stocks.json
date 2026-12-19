@@ -22253,7 +22253,8 @@
         "Symbol": "DAIC",
         "Name": "CID HOLDCO INC",
         "Country": "USA",
-        "Exchange": "NASDAQ"
+        "Exchange": "NASDAQ",
+        "Penny": true
     },
     {
         "Symbol": "DAIO",
@@ -23350,6 +23351,7 @@
         "Name": "Liberty Defense Holdings Ltd",
         "Country": "USA",
         "Exchange": "NASDAQ",
+        "Penny": true,
         "dividend": true
     },
     {
@@ -23659,7 +23661,8 @@
         "Symbol": "DFNS",
         "Name": "T3 DEFENSE INC",
         "Country": "USA",
-        "Exchange": "NASDAQ"
+        "Exchange": "NASDAQ",
+        "Penny": true
     },
     {
         "Symbol": "DFP",
