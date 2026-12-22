@@ -6484,12 +6484,6 @@
         "Pooled": true
     },
     {
-        "Symbol": "ASGN",
-        "Name": "ASGN Incorporated",
-        "Security Name": "ASGN Incorporated Common Stock",
-        "Country": "USA"
-    },
-    {
         "Symbol": "ASH",
         "Name": "Ashland Inc.",
         "Security Name": "Ashland Inc. Common Stock",
@@ -8250,8 +8244,7 @@
         "Symbol": "AYTU",
         "Name": "Aytu Biopharma Inc",
         "Country": "USA",
-        "Exchange": "NASDAQ",
-        "ownWebull": true,
+        "Exchange": "NASDAQ",        
         "lastWebullTradeDate": "2025-07-31",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 2.37,
@@ -9992,6 +9985,7 @@
         "lastWebullTradeDate": "2026-03-02",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 10.0,
+        "ownWebull": true,
         "hasWebullSell": false
     },
     {
@@ -12674,7 +12668,8 @@
         "Symbol": "BOOM",
         "Name": "DMC GLOBAL INC",
         "Country": "USA",
-        "Exchange": "NASDAQ"
+        "Exchange": "NASDAQ",
+        "ownWebull": true
     },
     {
         "Symbol": "BOOT",
@@ -17400,13 +17395,12 @@
         "Name": "Cherry Hill Mortgage Investment Corporation",
         "Security Name": "Cherry Hill Mortgage Investment Corporation Common Stock",
         "Country": "USA",
-        "Exchange": "NYSE",
-        "ownWebull": true,
-        "Pooled": true,
+        "Exchange": "NYSE",                
         "lastWebullTradeDate": "2026-10-28",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 2.59,
-        "hasWebullSell": true
+        "hasWebullSell": true,
+        "Pooled": true
     },
     {
         "Symbol": "CHMI PRA",
