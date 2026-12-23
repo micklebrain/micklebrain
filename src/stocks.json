@@ -19845,11 +19845,6 @@
         "Exchange": "NYSE"
     },
     {
-        "Symbol": "COVTY",
-        "Name": "COVESTRO AG",
-        "Exchange": "OTC Pink"
-    },
-    {
         "Symbol": "COWG",
         "Name": "Pacer US Large Cap Cash Cows Growth Leaders ETF",
         "Country": "USA",
@@ -28636,7 +28631,8 @@
         "Symbol": "ENRD",
         "Name": "EINRIDE AB",
         "Country": "USA",
-        "Exchange": "NASDAQ"
+        "Exchange": "NASDAQ",
+        "Penny": true
     },
     {
         "Symbol": "ENRG",
