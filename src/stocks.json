@@ -430,7 +430,7 @@
         "Symbol": "AAL",
         "Name": "American Ailine",
         "Country": "USA",
-        "Exchange": "NASDAQ",        
+        "Exchange": "NASDAQ",
         "lastWebullTradeDate": "2026-10-14",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 12.05,
@@ -8244,7 +8244,7 @@
         "Symbol": "AYTU",
         "Name": "Aytu Biopharma Inc",
         "Country": "USA",
-        "Exchange": "NASDAQ",        
+        "Exchange": "NASDAQ",
         "lastWebullTradeDate": "2025-07-31",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 2.37,
@@ -9981,7 +9981,7 @@
     {
         "Symbol": "BEBE-U",
         "Name": "TGE Value Creative Solutions Corp.",
-        "Country": "France",        
+        "Country": "France",
         "lastWebullTradeDate": "2026-03-02",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 10.0,
@@ -10711,7 +10711,7 @@
         "Symbol": "BH-A",
         "Name": "Biglari Holdings Inc.",
         "Security Name": "Biglari Holdings Inc. Class A Common Stock",
-        "Country": "USA",        
+        "Country": "USA",
         "lastWebullTradeDate": "2026-05-15",
         "lastWebullSide": "SELL",
         "lastWebullFillPrice": 1405.0,
@@ -17396,7 +17396,7 @@
         "Name": "Cherry Hill Mortgage Investment Corporation",
         "Security Name": "Cherry Hill Mortgage Investment Corporation Common Stock",
         "Country": "USA",
-        "Exchange": "NYSE",                
+        "Exchange": "NYSE",
         "lastWebullTradeDate": "2026-10-28",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 2.59,
@@ -23844,7 +23844,7 @@
         "Symbol": "DGNX",
         "Name": "Diginex Limited",
         "Country": "Hong Kong",
-        "Exchange": "NASDAQ",        
+        "Exchange": "NASDAQ",
         "lastWebullTradeDate": "2026-06-04",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 1.06,
@@ -32412,6 +32412,10 @@
         "Pooled": true
     },
     {
+        "Symbol": "FFM",
+        "Name": "Fairmount Biotech Opportunities Corp"
+    },
+    {
         "Symbol": "FFND",
         "Name": "One Global ETF",
         "Security Name": "One Global ETF",
@@ -35664,7 +35668,7 @@
         "Symbol": "FULC",
         "Name": "Fulcrum Therapeutics",
         "Country": "USA",
-        "Exchange": "NASDAQ",        
+        "Exchange": "NASDAQ",
         "lastWebullTradeDate": "2025-04-22",
         "lastWebullSide": "SELL",
         "lastWebullFillPrice": 3.51,
@@ -53817,6 +53821,10 @@
         "Country": "Denmark",
         "Exchange": "NASDAQ",
         "Penny": true
+    },
+    {
+        "Symbol": "LIS",
+        "Name": "LIS Technologies Inc."
     },
     {
         "Symbol": "LIT",
@@ -84954,7 +84962,7 @@
         "Symbol": "SSTICVR11WB",
         "Name": "SoundThinking Inc",
         "Country": "USA",
-        "Exchange": "NASDAQ",        
+        "Exchange": "NASDAQ",
         "lastWebullTradeDate": "2025-07-31",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 11.6,
