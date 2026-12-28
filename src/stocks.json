@@ -3013,7 +3013,8 @@
         "Symbol": "AIB",
         "Name": "AIB DATA CENTERS INC",
         "Country": "USA",
-        "Exchange": "NYSE American"
+        "Exchange": "NYSE American",
+        "Penny": true
     },
     {
         "Symbol": "AIBD",
@@ -4117,6 +4118,7 @@
         "Security Name": "Alexander's, Inc. Common Stock",
         "Country": "USA",
         "Exchange": "NYSE",
+        "ownEtrade": true,
         "dividend": true,
         "Pooled": true
     },
