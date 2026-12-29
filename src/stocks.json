@@ -15016,7 +15016,8 @@
         "Symbol": "CADL",
         "Name": "CANDEL THERAPEUTICS INC",
         "Country": "USA",
-        "Exchange": "NASDAQ"
+        "Exchange": "NASDAQ",
+        "ownEtrade": true
     },
     {
         "Symbol": "CAE",
@@ -15259,7 +15260,8 @@
         "Name": "Cango Inc. American Depositary Shares,  each representing two (2) Class A Ordinary Shares",
         "Security Name": "Cango Inc. American Depositary Shares,  each representing two (2) Class A Ordinary Shares",
         "Country": "China",
-        "Exchange": "NYSE"
+        "Exchange": "NYSE",
+        "ownEtrade": true
     },
     {
         "Symbol": "CANQ",
@@ -34333,8 +34335,7 @@
         "Symbol": "FOFO",
         "Name": "Hang Feng Technology Innovation Co Ltd",
         "Country": "Hong Kong",
-        "Exchange": "NASDAQ",
-        "ownWebull": true,
+        "Exchange": "NASDAQ",        
         "lastWebullTradeDate": "2026-06-08",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 3.52,
@@ -73625,7 +73626,8 @@
         "Symbol": "QLYS",
         "Name": "QUALYS INC",
         "Country": "USA",
-        "Exchange": "NASDAQ"
+        "Exchange": "NASDAQ",
+        "ownWebull": true
     },
     {
         "Symbol": "QMAG",
