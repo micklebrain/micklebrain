@@ -26655,7 +26655,8 @@
         "Symbol": "EBON",
         "Name": "EBANG INTL HLDGS INC",
         "Country": "USA",
-        "Exchange": "NASDAQ"
+        "Exchange": "NASDAQ",
+        "Penny": true
     },
     {
         "Symbol": "EBR",
