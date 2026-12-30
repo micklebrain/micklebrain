@@ -26560,11 +26560,11 @@
         "Name": "Brinker International, Inc.",
         "Security Name": "Brinker International, Inc. Common Stock",
         "Country": "USA",
-        "Exchange": "NYSE",
-        "ownWebull": true,
+        "Exchange": "NYSE",        
         "lastWebullTradeDate": "2025-11-17",
         "lastWebullSide": "SELL",
         "lastWebullFillPrice": 122.68,
+        "ownWebull": true,
         "hasWebullSell": true
     },
     {
@@ -26586,12 +26586,12 @@
         "Symbol": "EBAY",
         "Name": "Ebay Inc.",
         "Country": "USA",
-        "Exchange": "NASDAQ",
-        "dividend": true,
-        "ownWebull": true,
+        "Exchange": "NASDAQ",        
         "lastWebullTradeDate": "2024-08-21",
         "lastWebullSide": "SELL",
         "lastWebullFillPrice": 58.1,
+        "dividend": true,
+        "ownWebull": true,
         "hasWebullSell": true
     },
     {
