@@ -4359,7 +4359,8 @@
         "Name": "AMETEK, Inc.",
         "Security Name": "AMETEK, Inc.",
         "Country": "USA",
-        "Exchange": "NYSE"
+        "Exchange": "NYSE",
+        "ownEtrade": true
     },
     {
         "Symbol": "AMEI",
@@ -83016,7 +83017,8 @@
         "Name": "TD SYNNEX Corporation",
         "Security Name": "TD SYNNEX Corporation Common Stock",
         "Country": "USA",
-        "Exchange": "NYSE"
+        "Exchange": "NYSE",
+        "ownWebull": true
     },
     {
         "Symbol": "SNXX",
