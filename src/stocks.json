@@ -11888,7 +11888,6 @@
         "Name": "BioLine RX Ltd",
         "Country": "Israel",
         "Exchange": "NASDAQ",
-        "ownWebull": true,
         "lastWebullTradeDate": "2026-05-19",
         "lastWebullSide": "BUY",
         "lastWebullFillPrice": 2.68,
