@@ -21745,7 +21745,8 @@
         "Name": "Cel",
         "Security Name": "Cel-Sci Corporation Common Stock",
         "Country": "USA",
-        "Exchange": "NYSE American"
+        "Exchange": "NYSE American",
+        "Penny": true
     },
     {
         "Symbol": "CVMC",
@@ -21802,7 +21803,8 @@
         "Symbol": "CVRX",
         "Name": "CVRX INC",
         "Country": "USA",
-        "Exchange": "NASDAQ"
+        "Exchange": "NASDAQ",
+        "Penny": true
     },
     {
         "Symbol": "CVS",
@@ -21857,7 +21859,8 @@
         "Symbol": "CVV",
         "Name": "CVD EQUIP CORP",
         "Country": "USA",
-        "Exchange": "NASDAQ"
+        "Exchange": "NASDAQ",
+        "ownEtrade": true
     },
     {
         "Symbol": "CVX",
@@ -38697,7 +38700,8 @@
         "Name": "Generac Holdlings Inc.",
         "Security Name": "Generac Holdlings Inc. Common Stock",
         "Country": "USA",
-        "Exchange": "NYSE"
+        "Exchange": "NYSE",
+        "ownEtrade": true
     },
     {
         "Symbol": "GNS",
@@ -55652,7 +55656,8 @@
         "Symbol": "MANH",
         "Name": "MANHATTAN ASSOCIATES INC",
         "Country": "USA",
-        "Exchange": "NASDAQ"
+        "Exchange": "NASDAQ",
+        "ownWebull": true
     },
     {
         "Symbol": "MANI",
